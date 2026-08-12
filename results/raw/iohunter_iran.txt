@@ -1,0 +1,600 @@
+[ Using Seed : 12121995 ]
+/home/othman/cib-causal-audit/detectors/InfoOpsGFM/data/processed/iran
+Get edge index from graph (14486N 400483E)
+/home/othman/cib-causal-audit/detectors/InfoOpsGFM/data/processed/iran/edge_index.th does not exist. Computing it now...
+Computing LLM-based features...
+Computing GNN features (positional_degree)...
+Compute gnnpositional_degree embed...
+/home/othman/cib-causal-audit/detectors/InfoOpsGFM/data/processed/iran/nodefeatures/all/gnnpositional_degree.pth
+Splits training:   0%|          | 0/5 [00:00<?, ?it/s]/home/othman/Goodware_Collection_Pipeline/venv/lib/python3.12/site-packages/sklearn/metrics/_classification.py:1879: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", result.shape[0])
+/home/othman/Goodware_Collection_Pipeline/venv/lib/python3.12/site-packages/sklearn/metrics/_classification.py:1879: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", result.shape[0])
+/home/othman/Goodware_Collection_Pipeline/venv/lib/python3.12/site-packages/sklearn/metrics/_classification.py:1879: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", result.shape[0])
+Epoch 0/1000 train_loss: 0.6887528896331787 -- val_f1_macro: 0.40415466886055124
+Epoch 1/1000 train_loss: 0.6164788603782654 -- val_f1_macro: 0.40415466886055124
+Epoch 2/1000 train_loss: 0.578676164150238 -- val_f1_macro: 0.40415466886055124
+Epoch 3/1000 train_loss: 0.6640896797180176 -- val_f1_macro: 0.6678420647615511
+Epoch 4/1000 train_loss: 0.49468716979026794 -- val_f1_macro: 0.7554476778633158
+Epoch 5/1000 train_loss: 0.5293719172477722 -- val_f1_macro: 0.772661142517876
+Epoch 6/1000 train_loss: 0.47716155648231506 -- val_f1_macro: 0.7770503445594176
+Epoch 7/1000 train_loss: 0.40351223945617676 -- val_f1_macro: 0.7735172672435584
+Epoch 8/1000 train_loss: 0.40573540329933167 -- val_f1_macro: 0.8077382797791688
+Epoch 9/1000 train_loss: 0.41010212898254395 -- val_f1_macro: 0.8505516253582144
+Epoch 10/1000 train_loss: 0.3716196119785309 -- val_f1_macro: 0.8358815669926781
+Epoch 11/1000 train_loss: 0.3344784080982208 -- val_f1_macro: 0.8666900709269247
+Epoch 12/1000 train_loss: 0.3082069456577301 -- val_f1_macro: 0.8715093662970443
+Epoch 13/1000 train_loss: 0.2870798408985138 -- val_f1_macro: 0.8615443564387255
+Epoch 14/1000 train_loss: 0.2950820028781891 -- val_f1_macro: 0.7288067784950212
+Epoch 15/1000 train_loss: 0.4025602340698242 -- val_f1_macro: 0.8587395492423425
+Epoch 16/1000 train_loss: 0.34808722138404846 -- val_f1_macro: 0.8461619859569016
+Epoch 17/1000 train_loss: 0.37741032242774963 -- val_f1_macro: 0.8819539975095023
+Epoch 18/1000 train_loss: 0.26445797085762024 -- val_f1_macro: 0.8698807114155525
+Epoch 19/1000 train_loss: 0.29112935066223145 -- val_f1_macro: 0.8451098962265795
+Epoch 20/1000 train_loss: 0.3239766061306 -- val_f1_macro: 0.876331043054531
+Epoch 21/1000 train_loss: 0.2629920542240143 -- val_f1_macro: 0.8983828825842946
+Epoch 22/1000 train_loss: 0.23862463235855103 -- val_f1_macro: 0.8822118002690937
+Epoch 23/1000 train_loss: 0.26261699199676514 -- val_f1_macro: 0.8775950891967228
+Epoch 24/1000 train_loss: 0.27233248949050903 -- val_f1_macro: 0.894470419696793
+Epoch 25/1000 train_loss: 0.24434548616409302 -- val_f1_macro: 0.905497582491738
+Epoch 26/1000 train_loss: 0.22664226591587067 -- val_f1_macro: 0.8977435517751988
+Epoch 27/1000 train_loss: 0.23366881906986237 -- val_f1_macro: 0.9022996784154214
+Epoch 28/1000 train_loss: 0.227170929312706 -- val_f1_macro: 0.9101553332305155
+Epoch 29/1000 train_loss: 0.21467827260494232 -- val_f1_macro: 0.9075679549118522
+Epoch 30/1000 train_loss: 0.2110397070646286 -- val_f1_macro: 0.9012734684516068
+Epoch 31/1000 train_loss: 0.2138444036245346 -- val_f1_macro: 0.9071371447074752
+Epoch 32/1000 train_loss: 0.20515140891075134 -- val_f1_macro: 0.9152859480640145
+Epoch 33/1000 train_loss: 0.19174286723136902 -- val_f1_macro: 0.9161051012111145
+Epoch 34/1000 train_loss: 0.18646539747714996 -- val_f1_macro: 0.909444536145058
+Epoch 35/1000 train_loss: 0.18743771314620972 -- val_f1_macro: 0.9142049252933409
+Epoch 36/1000 train_loss: 0.17739427089691162 -- val_f1_macro: 0.921395499188556
+Epoch 37/1000 train_loss: 0.16760243475437164 -- val_f1_macro: 0.9209955918976438
+Epoch 38/1000 train_loss: 0.1668732911348343 -- val_f1_macro: 0.9229732470807521
+Epoch 39/1000 train_loss: 0.15780603885650635 -- val_f1_macro: 0.923714385817858
+Epoch 40/1000 train_loss: 0.15280050039291382 -- val_f1_macro: 0.9281092905477768
+Epoch 41/1000 train_loss: 0.14592954516410828 -- val_f1_macro: 0.9312291320708053
+Epoch 42/1000 train_loss: 0.13746799528598785 -- val_f1_macro: 0.9377530247322887
+Epoch 43/1000 train_loss: 0.1319277435541153 -- val_f1_macro: 0.9409248451280956
+Epoch 44/1000 train_loss: 0.1268138736486435 -- val_f1_macro: 0.9432062410332445
+Epoch 45/1000 train_loss: 0.11772019416093826 -- val_f1_macro: 0.9436841183009435
+Epoch 46/1000 train_loss: 0.11139069497585297 -- val_f1_macro: 0.9469474829307225
+Epoch 47/1000 train_loss: 0.10477552562952042 -- val_f1_macro: 0.948818480305287
+Epoch 48/1000 train_loss: 0.09922705590724945 -- val_f1_macro: 0.9517257939209307
+Epoch 49/1000 train_loss: 0.09259854257106781 -- val_f1_macro: 0.9540478659630515
+Epoch 50/1000 train_loss: 0.08659785240888596 -- val_f1_macro: 0.958626720214292
+Epoch 51/1000 train_loss: 0.07979926466941833 -- val_f1_macro: 0.9613095335437484
+Epoch 52/1000 train_loss: 0.07398383319377899 -- val_f1_macro: 0.9628261201935153
+Epoch 53/1000 train_loss: 0.06851068139076233 -- val_f1_macro: 0.9625877735840849
+Epoch 54/1000 train_loss: 0.06334986537694931 -- val_f1_macro: 0.962441240872675
+Epoch 55/1000 train_loss: 0.057582009583711624 -- val_f1_macro: 0.9599523484257091
+Epoch 56/1000 train_loss: 0.05454103276133537 -- val_f1_macro: 0.9639820021359928
+Epoch 57/1000 train_loss: 0.05090172216296196 -- val_f1_macro: 0.962991824220746
+Epoch 58/1000 train_loss: 0.04659686237573624 -- val_f1_macro: 0.9651989210322272
+Epoch 59/1000 train_loss: 0.041411805897951126 -- val_f1_macro: 0.963718881362577
+Epoch 60/1000 train_loss: 0.038709916174411774 -- val_f1_macro: 0.9633550950469444
+Epoch 61/1000 train_loss: 0.03654618561267853 -- val_f1_macro: 0.964872567637879
+Epoch 62/1000 train_loss: 0.03354513645172119 -- val_f1_macro: 0.965700229650421
+Epoch 63/1000 train_loss: 0.03140038996934891 -- val_f1_macro: 0.9676263443937486
+Epoch 64/1000 train_loss: 0.028729863464832306 -- val_f1_macro: 0.9685729039200881
+Epoch 65/1000 train_loss: 0.02611205354332924 -- val_f1_macro: 0.9682181309145323
+Epoch 66/1000 train_loss: 0.02598939649760723 -- val_f1_macro: 0.9674388283822819
+Epoch 67/1000 train_loss: 0.023326236754655838 -- val_f1_macro: 0.9683626554838428
+Epoch 68/1000 train_loss: 0.018757862970232964 -- val_f1_macro: 0.9695059509935866
+Epoch 69/1000 train_loss: 0.018810875713825226 -- val_f1_macro: 0.9685729039200881
+Epoch 70/1000 train_loss: 0.017298676073551178 -- val_f1_macro: 0.9695232325766093
+Epoch 71/1000 train_loss: 0.01571001298725605 -- val_f1_macro: 0.9714941699329256
+Epoch 72/1000 train_loss: 0.013996342197060585 -- val_f1_macro: 0.9692740848554469
+Epoch 73/1000 train_loss: 0.011465273797512054 -- val_f1_macro: 0.9707847498187487
+Epoch 74/1000 train_loss: 0.0118873231112957 -- val_f1_macro: 0.9699445227096506
+Epoch 75/1000 train_loss: 0.010354816913604736 -- val_f1_macro: 0.9665995660364741
+Epoch 76/1000 train_loss: 0.008918477222323418 -- val_f1_macro: 0.9730778271588741
+Epoch 77/1000 train_loss: 0.00906096026301384 -- val_f1_macro: 0.9680834698795967
+Epoch 78/1000 train_loss: 0.008535617962479591 -- val_f1_macro: 0.967349604102866
+Epoch 79/1000 train_loss: 0.007054281421005726 -- val_f1_macro: 0.9676263443937486
+Epoch 80/1000 train_loss: 0.006630609277635813 -- val_f1_macro: 0.9680300896479572
+Epoch 81/1000 train_loss: 0.005739892832934856 -- val_f1_macro: 0.967349604102866
+Epoch 82/1000 train_loss: 0.005973441991955042 -- val_f1_macro: 0.9703982311555159
+Epoch 83/1000 train_loss: 0.005060018040239811 -- val_f1_macro: 0.9703816544151476
+Epoch 84/1000 train_loss: 0.005252091679722071 -- val_f1_macro: 0.9677340926525972
+Epoch 85/1000 train_loss: 0.004203356336802244 -- val_f1_macro: 0.9703483480573749
+Epoch 86/1000 train_loss: 0.00405104411765933 -- val_f1_macro: 0.968503680187869
+Epoch 87/1000 train_loss: 0.004227142781019211 -- val_f1_macro: 0.9682545944269664
+Epoch 88/1000 train_loss: 0.003691470017656684 -- val_f1_macro: 0.9665628475752243
+Epoch 89/1000 train_loss: 0.0032541558612138033 -- val_f1_macro: 0.9711552927155183
+Epoch 90/1000 train_loss: 0.0027602892369031906 -- val_f1_macro: 0.9711552927155183
+Epoch 91/1000 train_loss: 0.002739041345193982 -- val_f1_macro: 0.968940206678053
+Epoch 92/1000 train_loss: 0.0025729823391884565 -- val_f1_macro: 0.9700453105289566
+Epoch 93/1000 train_loss: 0.0021788824815303087 -- val_f1_macro: 0.970685707597119
+Epoch 94/1000 train_loss: 0.0019872456323355436 -- val_f1_macro: 0.9699783249211047
+Epoch 95/1000 train_loss: 0.002296337392181158 -- val_f1_macro: 0.9677340926525972
+Epoch 96/1000 train_loss: 0.002404598519206047 -- val_f1_macro: 0.9707189241815481
+Epoch 97/1000 train_loss: 0.0021439571864902973 -- val_f1_macro: 0.9707354563225545
+Epoch 98/1000 train_loss: 0.0016997199272736907 -- val_f1_macro: 0.9692910881831722
+Epoch 99/1000 train_loss: 0.0016985287657007575 -- val_f1_macro: 0.9681538827964847
+Epoch 100/1000 train_loss: 0.0025744002778083086 -- val_f1_macro: 0.9702980042145324Splits training:  20%|██        | 1/5 [00:12<00:48, 12.07s/it]/home/othman/Goodware_Collection_Pipeline/venv/lib/python3.12/site-packages/sklearn/metrics/_classification.py:1879: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", result.shape[0])
+/home/othman/Goodware_Collection_Pipeline/venv/lib/python3.12/site-packages/sklearn/metrics/_classification.py:1879: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", result.shape[0])
+/home/othman/Goodware_Collection_Pipeline/venv/lib/python3.12/site-packages/sklearn/metrics/_classification.py:1879: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", result.shape[0])
+
+Epoch 101/1000 train_loss: 0.0017077868105843663 -- val_f1_macro: 0.9714941699329256
+Epoch 102/1000 train_loss: 0.001867224695160985 -- val_f1_macro: 0.9700784961784755
+Epoch 103/1000 train_loss: 0.0018271671142429113 -- val_f1_macro: 0.969642731989453
+Epoch 104/1000 train_loss: 0.0012712734751403332 -- val_f1_macro: 0.9699614497176399
+Epoch 105/1000 train_loss: 0.001924998709000647 -- val_f1_macro: 0.9691882808400811
+Epoch 106/1000 train_loss: 0.001355451182462275 -- val_f1_macro: 0.9695918318662182
+Epoch 107/1000 train_loss: 0.0011236666468903422 -- val_f1_macro: 0.9707683690021283
+Epoch 0/1000 train_loss: 0.7031219601631165 -- val_f1_macro: 0.40415466886055124
+Epoch 1/1000 train_loss: 0.6178942918777466 -- val_f1_macro: 0.40415466886055124
+Epoch 2/1000 train_loss: 0.5711581707000732 -- val_f1_macro: 0.40415466886055124
+Epoch 3/1000 train_loss: 0.7266414165496826 -- val_f1_macro: 0.7293175908228211
+Epoch 4/1000 train_loss: 0.4922771751880646 -- val_f1_macro: 0.7697971940915231
+Epoch 5/1000 train_loss: 0.5479613542556763 -- val_f1_macro: 0.7822165883804606
+Epoch 6/1000 train_loss: 0.5080642700195312 -- val_f1_macro: 0.7739589351289253
+Epoch 7/1000 train_loss: 0.43444475531578064 -- val_f1_macro: 0.7642306063192723
+Epoch 8/1000 train_loss: 0.39944109320640564 -- val_f1_macro: 0.7917702089827626
+Epoch 9/1000 train_loss: 0.4162325859069824 -- val_f1_macro: 0.8288164623151492
+Epoch 10/1000 train_loss: 0.3876000642776489 -- val_f1_macro: 0.85970090686588
+Epoch 11/1000 train_loss: 0.3469119966030121 -- val_f1_macro: 0.8550564402778291
+Epoch 12/1000 train_loss: 0.31933555006980896 -- val_f1_macro: 0.8320442072800563
+Epoch 13/1000 train_loss: 0.33661162853240967 -- val_f1_macro: 0.8343206635064391
+Epoch 14/1000 train_loss: 0.38894760608673096 -- val_f1_macro: 0.8755913377044634
+Epoch 15/1000 train_loss: 0.2873661518096924 -- val_f1_macro: 0.8454813210337708
+Epoch 16/1000 train_loss: 0.32377177476882935 -- val_f1_macro: 0.8876963611788316
+Epoch 17/1000 train_loss: 0.27216774225234985 -- val_f1_macro: 0.8852418102629517
+Epoch 18/1000 train_loss: 0.2638757526874542 -- val_f1_macro: 0.8805501288574779
+Epoch 19/1000 train_loss: 0.27713602781295776 -- val_f1_macro: 0.8917412444288432
+Epoch 20/1000 train_loss: 0.249971404671669 -- val_f1_macro: 0.8933664776239512
+Epoch 21/1000 train_loss: 0.24054954946041107 -- val_f1_macro: 0.8791981291069126
+Epoch 22/1000 train_loss: 0.24853524565696716 -- val_f1_macro: 0.9017572688577873
+Epoch 23/1000 train_loss: 0.22909954190254211 -- val_f1_macro: 0.9061948846838495
+Epoch 24/1000 train_loss: 0.2232097089290619 -- val_f1_macro: 0.9042376334052855
+Epoch 25/1000 train_loss: 0.22446171939373016 -- val_f1_macro: 0.9113153334929884
+Epoch 26/1000 train_loss: 0.2115808129310608 -- val_f1_macro: 0.9173895300806417
+Epoch 27/1000 train_loss: 0.20307660102844238 -- val_f1_macro: 0.9190588587662302
+Epoch 28/1000 train_loss: 0.20314882695674896 -- val_f1_macro: 0.9232898016459516
+Epoch 29/1000 train_loss: 0.1866796612739563 -- val_f1_macro: 0.9254451879505443
+Epoch 30/1000 train_loss: 0.18230165541172028 -- val_f1_macro: 0.9238309372018388
+Epoch 31/1000 train_loss: 0.1775961071252823 -- val_f1_macro: 0.9302145355011484
+Epoch 32/1000 train_loss: 0.16611075401306152 -- val_f1_macro: 0.9299693246419819
+Epoch 33/1000 train_loss: 0.16340723633766174 -- val_f1_macro: 0.9342789910143272
+Epoch 34/1000 train_loss: 0.15051904320716858 -- val_f1_macro: 0.9348396397133247
+Epoch 35/1000 train_loss: 0.14639583230018616 -- val_f1_macro: 0.9369959741534992
+Epoch 36/1000 train_loss: 0.13707281649112701 -- val_f1_macro: 0.9381175105112791
+Epoch 37/1000 train_loss: 0.1309879720211029 -- val_f1_macro: 0.9413458801051662
+Epoch 38/1000 train_loss: 0.12388132512569427 -- val_f1_macro: 0.945045605066335
+Epoch 39/1000 train_loss: 0.11779225617647171 -- val_f1_macro: 0.9476798786361009
+Epoch 40/1000 train_loss: 0.11022017896175385 -- val_f1_macro: 0.9472535148323109
+Epoch 41/1000 train_loss: 0.10618273913860321 -- val_f1_macro: 0.9503835928869151
+Epoch 42/1000 train_loss: 0.09988369047641754 -- val_f1_macro: 0.949902322062006
+Epoch 43/1000 train_loss: 0.095001220703125 -- val_f1_macro: 0.9532022954895165
+Epoch 44/1000 train_loss: 0.08737242966890335 -- val_f1_macro: 0.9562747461309045
+Epoch 45/1000 train_loss: 0.08447746932506561 -- val_f1_macro: 0.9546106211051246
+Epoch 46/1000 train_loss: 0.07965143769979477 -- val_f1_macro: 0.9572895849031877
+Epoch 47/1000 train_loss: 0.07380376011133194 -- val_f1_macro: 0.9595246078943821
+Epoch 48/1000 train_loss: 0.07005733251571655 -- val_f1_macro: 0.9592323760440358
+Epoch 49/1000 train_loss: 0.06439928710460663 -- val_f1_macro: 0.9581276637057512
+Epoch 50/1000 train_loss: 0.06119677051901817 -- val_f1_macro: 0.9619055133123597
+Epoch 51/1000 train_loss: 0.05713878199458122 -- val_f1_macro: 0.9616721012795244
+Epoch 52/1000 train_loss: 0.05216992273926735 -- val_f1_macro: 0.9616721012795244
+Epoch 53/1000 train_loss: 0.048964016139507294 -- val_f1_macro: 0.9620565680643872
+Epoch 54/1000 train_loss: 0.04455292597413063 -- val_f1_macro: 0.9640630740237124
+Epoch 55/1000 train_loss: 0.04251858964562416 -- val_f1_macro: 0.9648921784529019
+Epoch 56/1000 train_loss: 0.03849777579307556 -- val_f1_macro: 0.9630853931078649
+Epoch 57/1000 train_loss: 0.03674677386879921 -- val_f1_macro: 0.9681887658788769
+Epoch 58/1000 train_loss: 0.03935934975743294 -- val_f1_macro: 0.9598496767462411
+Epoch 59/1000 train_loss: 0.04600820690393448 -- val_f1_macro: 0.9608860253613013
+Epoch 60/1000 train_loss: 0.03426478058099747 -- val_f1_macro: 0.964339112213293
+Epoch 61/1000 train_loss: 0.033151499927043915 -- val_f1_macro: 0.9645710811981028
+Epoch 62/1000 train_loss: 0.03129599615931511 -- val_f1_macro: 0.9657950520332794
+Epoch 63/1000 train_loss: 0.027422625571489334 -- val_f1_macro: 0.9674210931861253
+Epoch 64/1000 train_loss: 0.023959750309586525 -- val_f1_macro: 0.966325791365934
+Epoch 65/1000 train_loss: 0.02552288956940174 -- val_f1_macro: 0.9684159457499987
+Epoch 66/1000 train_loss: 0.020466353744268417 -- val_f1_macro: 0.9666863798399947
+Epoch 67/1000 train_loss: 0.020036302506923676 -- val_f1_macro: 0.9692227604963455
+Epoch 68/1000 train_loss: 0.01699088327586651 -- val_f1_macro: 0.9681887658788769
+Epoch 69/1000 train_loss: 0.016943927854299545 -- val_f1_macro: 0.9696931655315988
+Epoch 70/1000 train_loss: 0.01626192219555378 -- val_f1_macro: 0.9707354563225545
+Epoch 71/1000 train_loss: 0.014898475259542465 -- val_f1_macro: 0.9703483480573749
+Epoch 72/1000 train_loss: 0.01423170417547226 -- val_f1_macro: 0.9720392834154741
+Epoch 73/1000 train_loss: 0.012741977348923683 -- val_f1_macro: 0.971700109952014
+Epoch 74/1000 train_loss: 0.012343954294919968 -- val_f1_macro: 0.9707847498187487
+Epoch 75/1000 train_loss: 0.010776441544294357 -- val_f1_macro: 0.9699105127069769
+Epoch 76/1000 train_loss: 0.010283862240612507 -- val_f1_macro: 0.9712197329250659
+Epoch 77/1000 train_loss: 0.008781814947724342 -- val_f1_macro: 0.9704966302134331
+Epoch 78/1000 train_loss: 0.007765449117869139 -- val_f1_macro: 0.96855567772446
+Epoch 79/1000 train_loss: 0.007930569350719452 -- val_f1_macro: 0.9700286411256072
+Epoch 80/1000 train_loss: 0.007024477701634169 -- val_f1_macro: 0.971139058775845
+Epoch 81/1000 train_loss: 0.006864104885607958 -- val_f1_macro: 0.9700119204836186
+Epoch 82/1000 train_loss: 0.005758540704846382 -- val_f1_macro: 0.9712516575961916
+Epoch 83/1000 train_loss: 0.005575031507760286 -- val_f1_macro: 0.971283386741075
+Epoch 84/1000 train_loss: 0.005461015738546848 -- val_f1_macro: 0.9704640317769091
+Epoch 85/1000 train_loss: 0.004992874804884195 -- val_f1_macro: 0.9712036969332791
+Epoch 86/1000 train_loss: 0.004518488887697458 -- val_f1_macro: 0.9707847498187487
+Epoch 87/1000 train_loss: 0.004746588412672281 -- val_f1_macro: 0.9700453105289566
+Epoch 88/1000 train_loss: 0.004266148433089256 -- val_f1_macro: 0.9700784961784755
+Epoch 89/1000 train_loss: 0.003565956838428974 -- val_f1_macro: 0.9696931655315988
+Epoch 90/1000 train_loss: 0.0038578917738050222 -- val_f1_macro: 0.9708010804708918
+Epoch 91/1000 train_loss: 0.003450296353548765 -- val_f1_macro: 0.971590240458165
+Epoch 92/1000 train_loss: 0.0036620881874114275 -- val_f1_macro: 0.9704476572959229Splits training:  40%|████      | 2/5 [00:23<00:34, 11.63s/it]/home/othman/Goodware_Collection_Pipeline/venv/lib/python3.12/site-packages/sklearn/metrics/_classification.py:1879: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", result.shape[0])
+/home/othman/Goodware_Collection_Pipeline/venv/lib/python3.12/site-packages/sklearn/metrics/_classification.py:1879: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", result.shape[0])
+/home/othman/Goodware_Collection_Pipeline/venv/lib/python3.12/site-packages/sklearn/metrics/_classification.py:1879: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", result.shape[0])
+/home/othman/Goodware_Collection_Pipeline/venv/lib/python3.12/site-packages/sklearn/metrics/_classification.py:1879: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", result.shape[0])
+
+Epoch 93/1000 train_loss: 0.0028980036731809378 -- val_f1_macro: 0.9700784961784755
+Epoch 94/1000 train_loss: 0.0027400990948081017 -- val_f1_macro: 0.9716218731326958
+Epoch 95/1000 train_loss: 0.002984268357977271 -- val_f1_macro: 0.9712036969332791
+Epoch 96/1000 train_loss: 0.0026769565884023905 -- val_f1_macro: 0.9715743511749988
+Epoch 97/1000 train_loss: 0.002795334905385971 -- val_f1_macro: 0.9719926367433263
+Epoch 98/1000 train_loss: 0.0025439944583922625 -- val_f1_macro: 0.9716218731326958
+Epoch 99/1000 train_loss: 0.002390222856774926 -- val_f1_macro: 0.9712357197680317
+Epoch 100/1000 train_loss: 0.002177245682105422 -- val_f1_macro: 0.9720237822401403
+Epoch 101/1000 train_loss: 0.0019335186807438731 -- val_f1_macro: 0.9719769921605552
+Epoch 102/1000 train_loss: 0.002186413388699293 -- val_f1_macro: 0.9719769921605552
+Epoch 103/1000 train_loss: 0.002114564646035433 -- val_f1_macro: 0.9720237822401403
+Epoch 0/1000 train_loss: 0.6914319396018982 -- val_f1_macro: 0.40415466886055124
+Epoch 1/1000 train_loss: 0.6247142553329468 -- val_f1_macro: 0.40415466886055124
+Epoch 2/1000 train_loss: 0.6376559138298035 -- val_f1_macro: 0.40415466886055124
+Epoch 3/1000 train_loss: 0.5422699451446533 -- val_f1_macro: 0.40415466886055124
+Epoch 4/1000 train_loss: 0.5921618342399597 -- val_f1_macro: 0.7433595653265219
+Epoch 5/1000 train_loss: 0.46877023577690125 -- val_f1_macro: 0.7783007790938788
+Epoch 6/1000 train_loss: 0.4872170388698578 -- val_f1_macro: 0.7823297994596291
+Epoch 7/1000 train_loss: 0.4438577890396118 -- val_f1_macro: 0.7964052650212154
+Epoch 8/1000 train_loss: 0.4020550549030304 -- val_f1_macro: 0.7868156731376479
+Epoch 9/1000 train_loss: 0.4090830087661743 -- val_f1_macro: 0.8230712241013147
+Epoch 10/1000 train_loss: 0.40042850375175476 -- val_f1_macro: 0.825739947509553
+Epoch 11/1000 train_loss: 0.3687008023262024 -- val_f1_macro: 0.8208084773040514
+Epoch 12/1000 train_loss: 0.34062913060188293 -- val_f1_macro: 0.8544900929078361
+Epoch 13/1000 train_loss: 0.3178219199180603 -- val_f1_macro: 0.8383399825345232
+Epoch 14/1000 train_loss: 0.3192387819290161 -- val_f1_macro: 0.8725781267181281
+Epoch 15/1000 train_loss: 0.2888444662094116 -- val_f1_macro: 0.883928600631245
+Epoch 16/1000 train_loss: 0.26886799931526184 -- val_f1_macro: 0.8815449439202738
+Epoch 17/1000 train_loss: 0.2707958519458771 -- val_f1_macro: 0.8816706206438454
+Epoch 18/1000 train_loss: 0.2644743323326111 -- val_f1_macro: 0.891095921756299
+Epoch 19/1000 train_loss: 0.24580682814121246 -- val_f1_macro: 0.8968826422770857
+Epoch 20/1000 train_loss: 0.24346822500228882 -- val_f1_macro: 0.9048150941889557
+Epoch 21/1000 train_loss: 0.21774624288082123 -- val_f1_macro: 0.8963432088163732
+Epoch 22/1000 train_loss: 0.22207880020141602 -- val_f1_macro: 0.9071843651951037
+Epoch 23/1000 train_loss: 0.20508679747581482 -- val_f1_macro: 0.9104035061477922
+Epoch 24/1000 train_loss: 0.20210956037044525 -- val_f1_macro: 0.9122278270513777
+Epoch 25/1000 train_loss: 0.1901133507490158 -- val_f1_macro: 0.9115349954735752
+Epoch 26/1000 train_loss: 0.18556244671344757 -- val_f1_macro: 0.9137653702776387
+Epoch 27/1000 train_loss: 0.17609204351902008 -- val_f1_macro: 0.9160099405384898
+Epoch 28/1000 train_loss: 0.17079803347587585 -- val_f1_macro: 0.9246982053244875
+Epoch 29/1000 train_loss: 0.16265319287776947 -- val_f1_macro: 0.931304682006247
+Epoch 30/1000 train_loss: 0.1527964025735855 -- val_f1_macro: 0.9298001837470411
+Epoch 31/1000 train_loss: 0.151979461312294 -- val_f1_macro: 0.9324591501847674
+Epoch 32/1000 train_loss: 0.14243824779987335 -- val_f1_macro: 0.934413875330524
+Epoch 33/1000 train_loss: 0.13272802531719208 -- val_f1_macro: 0.9393686042541004
+Epoch 34/1000 train_loss: 0.1274627298116684 -- val_f1_macro: 0.9434322852894665
+Epoch 35/1000 train_loss: 0.11721338331699371 -- val_f1_macro: 0.9490420815175151
+Epoch 36/1000 train_loss: 0.11010035872459412 -- val_f1_macro: 0.9531755267797755
+Epoch 37/1000 train_loss: 0.1003829687833786 -- val_f1_macro: 0.9565962006999742
+Epoch 38/1000 train_loss: 0.09150069952011108 -- val_f1_macro: 0.9539194224122591
+Epoch 39/1000 train_loss: 0.08909057080745697 -- val_f1_macro: 0.9561965718597866
+Epoch 40/1000 train_loss: 0.0906190350651741 -- val_f1_macro: 0.9547962865515012
+Epoch 41/1000 train_loss: 0.08352775126695633 -- val_f1_macro: 0.9661039040196089
+Epoch 42/1000 train_loss: 0.06937228888273239 -- val_f1_macro: 0.9637959194379659
+Epoch 43/1000 train_loss: 0.07387255132198334 -- val_f1_macro: 0.966983461610683
+Epoch 44/1000 train_loss: 0.06128236651420593 -- val_f1_macro: 0.967108912496959
+Epoch 45/1000 train_loss: 0.0628819689154625 -- val_f1_macro: 0.9662994082945512
+Epoch 46/1000 train_loss: 0.05577924847602844 -- val_f1_macro: 0.9658541198399211
+Epoch 47/1000 train_loss: 0.05302560701966286 -- val_f1_macro: 0.9705772545623029
+Epoch 48/1000 train_loss: 0.04872477054595947 -- val_f1_macro: 0.9709458214068869
+Epoch 49/1000 train_loss: 0.043857987970113754 -- val_f1_macro: 0.9714454684342813
+Epoch 50/1000 train_loss: 0.043393027037382126 -- val_f1_macro: 0.9695059509935866
+Epoch 51/1000 train_loss: 0.03823786601424217 -- val_f1_macro: 0.9693753252667188
+Epoch 52/1000 train_loss: 0.037421815097332 -- val_f1_macro: 0.9708010804708918
+Epoch 53/1000 train_loss: 0.03157160431146622 -- val_f1_macro: 0.9702641837893098
+Epoch 54/1000 train_loss: 0.032122932374477386 -- val_f1_macro: 0.9708010804708918
+Epoch 55/1000 train_loss: 0.027732525020837784 -- val_f1_macro: 0.971283386741075
+Epoch 56/1000 train_loss: 0.02814505062997341 -- val_f1_macro: 0.9715584130831518
+Epoch 57/1000 train_loss: 0.02338959462940693 -- val_f1_macro: 0.9707189241815481
+Epoch 58/1000 train_loss: 0.02343043126165867 -- val_f1_macro: 0.971171476964077
+Epoch 59/1000 train_loss: 0.021422317251563072 -- val_f1_macro: 0.9696595948238143
+Epoch 60/1000 train_loss: 0.020472662523388863 -- val_f1_macro: 0.9695404613097127
+Epoch 61/1000 train_loss: 0.017372237518429756 -- val_f1_macro: 0.9690835646486051
+Epoch 62/1000 train_loss: 0.017479028552770615 -- val_f1_macro: 0.9719926367433263
+Epoch 63/1000 train_loss: 0.014833493158221245 -- val_f1_macro: 0.9716845586199032
+Epoch 64/1000 train_loss: 0.014323435723781586 -- val_f1_macro: 0.9707354563225545
+Epoch 65/1000 train_loss: 0.012604299001395702 -- val_f1_macro: 0.971139058775845
+Epoch 66/1000 train_loss: 0.01219862513244152 -- val_f1_macro: 0.9708497728115777
+Epoch 67/1000 train_loss: 0.010520482435822487 -- val_f1_macro: 0.9724407201643853
+Epoch 68/1000 train_loss: 0.010597702115774155 -- val_f1_macro: 0.9699445227096506
+Epoch 69/1000 train_loss: 0.008863972499966621 -- val_f1_macro: 0.9699445227096506
+Epoch 70/1000 train_loss: 0.00754565978422761 -- val_f1_macro: 0.9704147571232319
+Epoch 71/1000 train_loss: 0.006788788828998804 -- val_f1_macro: 0.9692910881831722
+Epoch 72/1000 train_loss: 0.007113531697541475 -- val_f1_macro: 0.9696258173131846
+Epoch 73/1000 train_loss: 0.005705284420400858 -- val_f1_macro: 0.9699445227096506
+Epoch 74/1000 train_loss: 0.0059754932299256325 -- val_f1_macro: 0.9695918318662182
+Epoch 75/1000 train_loss: 0.004628706257790327 -- val_f1_macro: 0.9704147571232319
+Epoch 76/1000 train_loss: 0.004685202147811651 -- val_f1_macro: 0.9696258173131846
+Epoch 77/1000 train_loss: 0.004298404790461063 -- val_f1_macro: 0.9688020093172889
+Epoch 78/1000 train_loss: 0.004272807855159044 -- val_f1_macro: 0.9696088506529964
+Epoch 79/1000 train_loss: 0.003471161937341094 -- val_f1_macro: 0.9696595948238143
+Epoch 80/1000 train_loss: 0.003441253677010536 -- val_f1_macro: 0.971171476964077
+Epoch 81/1000 train_loss: 0.0029955836944282055 -- val_f1_macro: 0.9719769921605552
+Epoch 82/1000 train_loss: 0.0033463016152381897 -- val_f1_macro: 0.9720392834154741
+Epoch 83/1000 train_loss: 0.0025448149535804987 -- val_f1_macro: 0.9736291180599626
+Epoch 84/1000 train_loss: 0.0026429598219692707 -- val_f1_macro: 0.9719926367433263
+Epoch 85/1000 train_loss: 0.003466867608949542 -- val_f1_macro: 0.9727511220619358
+Epoch 86/1000 train_loss: 0.0025354446843266487 -- val_f1_macro: 0.9716218731326958
+Epoch 87/1000 train_loss: 0.002142033539712429 -- val_f1_macro: 0.9712516575961916
+Epoch 88/1000 train_loss: 0.0021722319070249796 -- val_f1_macro: 0.9704803560372716Splits training:  60%|██████    | 3/5 [00:35<00:24, 12.01s/it]/home/othman/Goodware_Collection_Pipeline/venv/lib/python3.12/site-packages/sklearn/metrics/_classification.py:1879: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", result.shape[0])
+/home/othman/Goodware_Collection_Pipeline/venv/lib/python3.12/site-packages/sklearn/metrics/_classification.py:1879: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", result.shape[0])
+/home/othman/Goodware_Collection_Pipeline/venv/lib/python3.12/site-packages/sklearn/metrics/_classification.py:1879: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", result.shape[0])
+
+Epoch 89/1000 train_loss: 0.0022414824925363064 -- val_f1_macro: 0.9699951484624987
+Epoch 90/1000 train_loss: 0.001719155116006732 -- val_f1_macro: 0.9707354563225545
+Epoch 91/1000 train_loss: 0.0021909745410084724 -- val_f1_macro: 0.9707519378829652
+Epoch 92/1000 train_loss: 0.0017801555804908276 -- val_f1_macro: 0.9692740848554469
+Epoch 93/1000 train_loss: 0.0021922399755567312 -- val_f1_macro: 0.9703483480573749
+Epoch 94/1000 train_loss: 0.0020242396276444197 -- val_f1_macro: 0.9711064412739283
+Epoch 95/1000 train_loss: 0.0015436123358085752 -- val_f1_macro: 0.9711227750079096
+Epoch 96/1000 train_loss: 0.0017404735554009676 -- val_f1_macro: 0.9708173610959859
+Epoch 97/1000 train_loss: 0.0015572544652968645 -- val_f1_macro: 0.9693753252667188
+Epoch 98/1000 train_loss: 0.00166054826695472 -- val_f1_macro: 0.9697761948835137
+Epoch 99/1000 train_loss: 0.0016352977836504579 -- val_f1_macro: 0.9716218731326958
+Epoch 100/1000 train_loss: 0.001454089186154306 -- val_f1_macro: 0.9715584130831518
+Epoch 101/1000 train_loss: 0.0014188740169629455 -- val_f1_macro: 0.9711552927155183
+Epoch 102/1000 train_loss: 0.0012735994532704353 -- val_f1_macro: 0.9719769921605552
+Epoch 103/1000 train_loss: 0.0013125402620062232 -- val_f1_macro: 0.9712197329250659
+Epoch 104/1000 train_loss: 0.001118080923333764 -- val_f1_macro: 0.9712357197680317
+Epoch 105/1000 train_loss: 0.0013456871965900064 -- val_f1_macro: 0.9711876116580356
+Epoch 106/1000 train_loss: 0.0012002472067251801 -- val_f1_macro: 0.9707683690021283
+Epoch 107/1000 train_loss: 0.0012834910303354263 -- val_f1_macro: 0.971171476964077
+Epoch 108/1000 train_loss: 0.0012295541819185019 -- val_f1_macro: 0.971590240458165
+Epoch 109/1000 train_loss: 0.0011225863127037883 -- val_f1_macro: 0.9720082333928723
+Epoch 110/1000 train_loss: 0.001043622032739222 -- val_f1_macro: 0.971590240458165
+Epoch 111/1000 train_loss: 0.001054483582265675 -- val_f1_macro: 0.9711876116580356
+Epoch 112/1000 train_loss: 0.0009653645101934671 -- val_f1_macro: 0.971171476964077
+Epoch 113/1000 train_loss: 0.0012966470094397664 -- val_f1_macro: 0.9707847498187487
+Epoch 114/1000 train_loss: 0.0010614616330713034 -- val_f1_macro: 0.971590240458165
+Epoch 0/1000 train_loss: 0.7010409832000732 -- val_f1_macro: 0.40415466886055124
+Epoch 1/1000 train_loss: 0.6178125739097595 -- val_f1_macro: 0.40415466886055124
+Epoch 2/1000 train_loss: 0.5653904676437378 -- val_f1_macro: 0.40415466886055124
+Epoch 3/1000 train_loss: 0.6189367771148682 -- val_f1_macro: 0.759408492467501
+Epoch 4/1000 train_loss: 0.54267817735672 -- val_f1_macro: 0.7769539136515753
+Epoch 5/1000 train_loss: 0.5538026094436646 -- val_f1_macro: 0.7748437202956734
+Epoch 6/1000 train_loss: 0.48573848605155945 -- val_f1_macro: 0.7700295519859324
+Epoch 7/1000 train_loss: 0.4106544256210327 -- val_f1_macro: 0.7729831605921249
+Epoch 8/1000 train_loss: 0.39967644214630127 -- val_f1_macro: 0.8153847402379268
+Epoch 9/1000 train_loss: 0.3976306617259979 -- val_f1_macro: 0.8306184647363959
+Epoch 10/1000 train_loss: 0.3733648657798767 -- val_f1_macro: 0.8443298453497454
+Epoch 11/1000 train_loss: 0.3382444679737091 -- val_f1_macro: 0.8617061830574154
+Epoch 12/1000 train_loss: 0.3236352503299713 -- val_f1_macro: 0.8712181861628128
+Epoch 13/1000 train_loss: 0.3006089925765991 -- val_f1_macro: 0.8682837649467472
+Epoch 14/1000 train_loss: 0.29288217425346375 -- val_f1_macro: 0.8662539743308288
+Epoch 15/1000 train_loss: 0.28164511919021606 -- val_f1_macro: 0.8752448979733131
+Epoch 16/1000 train_loss: 0.26217910647392273 -- val_f1_macro: 0.8887634582008632
+Epoch 17/1000 train_loss: 0.24794018268585205 -- val_f1_macro: 0.8924316293788321
+Epoch 18/1000 train_loss: 0.24286587536334991 -- val_f1_macro: 0.896469727958479
+Epoch 19/1000 train_loss: 0.23028668761253357 -- val_f1_macro: 0.8917012807380111
+Epoch 20/1000 train_loss: 0.22103102505207062 -- val_f1_macro: 0.8943728682350015
+Epoch 21/1000 train_loss: 0.21325314044952393 -- val_f1_macro: 0.9073486515249265
+Epoch 22/1000 train_loss: 0.2000458836555481 -- val_f1_macro: 0.9053319711494003
+Epoch 23/1000 train_loss: 0.19805853068828583 -- val_f1_macro: 0.9124354020918781
+Epoch 24/1000 train_loss: 0.20667140185832977 -- val_f1_macro: 0.8914769886344325
+Epoch 25/1000 train_loss: 0.2117796391248703 -- val_f1_macro: 0.9245296014885479
+Epoch 26/1000 train_loss: 0.17626293003559113 -- val_f1_macro: 0.9210177973333095
+Epoch 27/1000 train_loss: 0.17901377379894257 -- val_f1_macro: 0.9264801193153424
+Epoch 28/1000 train_loss: 0.16618941724300385 -- val_f1_macro: 0.9274448161386779
+Epoch 29/1000 train_loss: 0.16405494511127472 -- val_f1_macro: 0.9310925178513854
+Epoch 30/1000 train_loss: 0.15245433151721954 -- val_f1_macro: 0.9348396397133247
+Epoch 31/1000 train_loss: 0.15399931371212006 -- val_f1_macro: 0.9365624892590609
+Epoch 32/1000 train_loss: 0.13833829760551453 -- val_f1_macro: 0.9341080634835057
+Epoch 33/1000 train_loss: 0.14335305988788605 -- val_f1_macro: 0.9455261396881931
+Epoch 34/1000 train_loss: 0.12560348212718964 -- val_f1_macro: 0.9411582201047599
+Epoch 35/1000 train_loss: 0.12495027482509613 -- val_f1_macro: 0.9455264651405694
+Epoch 36/1000 train_loss: 0.1137375459074974 -- val_f1_macro: 0.9427439118762811
+Epoch 37/1000 train_loss: 0.1170637309551239 -- val_f1_macro: 0.9472383605290831
+Epoch 38/1000 train_loss: 0.10281627625226974 -- val_f1_macro: 0.9459274355774092
+Epoch 39/1000 train_loss: 0.1012347862124443 -- val_f1_macro: 0.9520203247005617
+Epoch 40/1000 train_loss: 0.09221488237380981 -- val_f1_macro: 0.9512206634455711
+Epoch 41/1000 train_loss: 0.08719123899936676 -- val_f1_macro: 0.9482375800785328
+Epoch 42/1000 train_loss: 0.08285964280366898 -- val_f1_macro: 0.9519988092031506
+Epoch 43/1000 train_loss: 0.0758243054151535 -- val_f1_macro: 0.9536470281859702
+Epoch 44/1000 train_loss: 0.07258037477731705 -- val_f1_macro: 0.9552996380259421
+Epoch 45/1000 train_loss: 0.06644759327173233 -- val_f1_macro: 0.9549674873816569
+Epoch 46/1000 train_loss: 0.06283245980739594 -- val_f1_macro: 0.9584176147404868
+Epoch 47/1000 train_loss: 0.062418438494205475 -- val_f1_macro: 0.9558562470953045
+Epoch 48/1000 train_loss: 0.05850721523165703 -- val_f1_macro: 0.9619055133123597
+Epoch 49/1000 train_loss: 0.05254565551877022 -- val_f1_macro: 0.9637327454127516
+Epoch 50/1000 train_loss: 0.04970724880695343 -- val_f1_macro: 0.9628261201935153
+Epoch 51/1000 train_loss: 0.0460314117372036 -- val_f1_macro: 0.9624834289258536
+Epoch 52/1000 train_loss: 0.04418317973613739 -- val_f1_macro: 0.9637749257194084
+Epoch 53/1000 train_loss: 0.04105668142437935 -- val_f1_macro: 0.9654669806492929
+Epoch 54/1000 train_loss: 0.03772404417395592 -- val_f1_macro: 0.964547020987054
+Epoch 55/1000 train_loss: 0.03806151822209358 -- val_f1_macro: 0.9644465618723701
+Epoch 56/1000 train_loss: 0.03599078953266144 -- val_f1_macro: 0.9652380604349633
+Epoch 57/1000 train_loss: 0.03068051114678383 -- val_f1_macro: 0.9656427191215712
+Epoch 58/1000 train_loss: 0.029081935063004494 -- val_f1_macro: 0.9633020499432713
+Epoch 59/1000 train_loss: 0.029231343418359756 -- val_f1_macro: 0.9623080926359615
+Epoch 60/1000 train_loss: 0.02833709865808487 -- val_f1_macro: 0.9669977854501259
+Epoch 61/1000 train_loss: 0.0225711390376091 -- val_f1_macro: 0.9668434228697385
+Epoch 62/1000 train_loss: 0.024170227348804474 -- val_f1_macro: 0.9653922383132151
+Epoch 63/1000 train_loss: 0.0229606032371521 -- val_f1_macro: 0.9699783249211047
+Epoch 64/1000 train_loss: 0.018411973491311073 -- val_f1_macro: 0.9669210754863559
+Epoch 65/1000 train_loss: 0.019348204135894775 -- val_f1_macro: 0.9699275437540225
+Epoch 66/1000 train_loss: 0.015744147822260857 -- val_f1_macro: 0.9689059750259261
+Epoch 67/1000 train_loss: 0.01619463600218296 -- val_f1_macro: 0.9699105127069769
+Epoch 68/1000 train_loss: 0.013612139970064163 -- val_f1_macro: 0.9689948199837322
+Epoch 69/1000 train_loss: 0.013274251483380795 -- val_f1_macro: 0.969557637338905
+Epoch 70/1000 train_loss: 0.011982979252934456 -- val_f1_macro: 0.969642731989453
+Epoch 71/1000 train_loss: 0.011570155620574951 -- val_f1_macro: 0.9690482295662922
+Epoch 72/1000 train_loss: 0.00973430648446083 -- val_f1_macro: 0.9702301557321491
+Epoch 73/1000 train_loss: 0.00908905640244484 -- val_f1_macro: 0.9699951484624987Splits training:  80%|████████  | 4/5 [00:47<00:11, 12.00s/it]/home/othman/Goodware_Collection_Pipeline/venv/lib/python3.12/site-packages/sklearn/metrics/_classification.py:1879: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", result.shape[0])
+/home/othman/Goodware_Collection_Pipeline/venv/lib/python3.12/site-packages/sklearn/metrics/_classification.py:1879: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", result.shape[0])
+/home/othman/Goodware_Collection_Pipeline/venv/lib/python3.12/site-packages/sklearn/metrics/_classification.py:1879: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", result.shape[0])
+/home/othman/Goodware_Collection_Pipeline/venv/lib/python3.12/site-packages/sklearn/metrics/_classification.py:1879: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", result.shape[0])
+
+Epoch 74/1000 train_loss: 0.008530871011316776 -- val_f1_macro: 0.9696088506529964
+Epoch 75/1000 train_loss: 0.007296255324035883 -- val_f1_macro: 0.971363299376699
+Epoch 76/1000 train_loss: 0.006975998170673847 -- val_f1_macro: 0.9717528602208305
+Epoch 77/1000 train_loss: 0.006342670880258083 -- val_f1_macro: 0.9707354563225545
+Epoch 78/1000 train_loss: 0.005744265858083963 -- val_f1_macro: 0.9719612995130064
+Epoch 79/1000 train_loss: 0.004727460443973541 -- val_f1_macro: 0.9714779857701699
+Epoch 80/1000 train_loss: 0.004170667380094528 -- val_f1_macro: 0.9706690228717536
+Epoch 81/1000 train_loss: 0.004172871354967356 -- val_f1_macro: 0.9715584130831518
+Epoch 82/1000 train_loss: 0.004126490093767643 -- val_f1_macro: 0.9715103046090738
+Epoch 83/1000 train_loss: 0.0031642212998121977 -- val_f1_macro: 0.9710240182459584
+Epoch 84/1000 train_loss: 0.0032170694321393967 -- val_f1_macro: 0.9702130634789743
+Epoch 85/1000 train_loss: 0.003204489592462778 -- val_f1_macro: 0.9710571388882616
+Epoch 86/1000 train_loss: 0.0031918324530124664 -- val_f1_macro: 0.9707023413199513
+Epoch 87/1000 train_loss: 0.0025983303785324097 -- val_f1_macro: 0.9706690228717536
+Epoch 88/1000 train_loss: 0.0021463476587086916 -- val_f1_macro: 0.970281119883726
+Epoch 89/1000 train_loss: 0.002193472348153591 -- val_f1_macro: 0.9702980042145324
+Epoch 90/1000 train_loss: 0.0021557898726314306 -- val_f1_macro: 0.9695404613097127
+Epoch 91/1000 train_loss: 0.0015860674902796745 -- val_f1_macro: 0.9691361633264968
+Epoch 92/1000 train_loss: 0.002005718182772398 -- val_f1_macro: 0.969065924137138
+Epoch 93/1000 train_loss: 0.0017435031477361917 -- val_f1_macro: 0.969859105569519
+Epoch 94/1000 train_loss: 0.0018612804124131799 -- val_f1_macro: 0.969065924137138
+Epoch 95/1000 train_loss: 0.001646437798626721 -- val_f1_macro: 0.967921844551695
+Epoch 96/1000 train_loss: 0.001857687602750957 -- val_f1_macro: 0.9687316282279499
+Epoch 97/1000 train_loss: 0.0016067413380369544 -- val_f1_macro: 0.9703316181588112
+Epoch 98/1000 train_loss: 0.0014399788342416286 -- val_f1_macro: 0.9699445227096506
+Epoch 99/1000 train_loss: 0.0016425204230472445 -- val_f1_macro: 0.9699105127069769
+Epoch 100/1000 train_loss: 0.0010983464308083057 -- val_f1_macro: 0.9702641837893098
+Epoch 101/1000 train_loss: 0.0015926249325275421 -- val_f1_macro: 0.9698934294240682
+Epoch 102/1000 train_loss: 0.0008990116766653955 -- val_f1_macro: 0.9702980042145324
+Epoch 103/1000 train_loss: 0.0012343821581453085 -- val_f1_macro: 0.9703316181588112
+Epoch 104/1000 train_loss: 0.0010698619298636913 -- val_f1_macro: 0.969557637338905
+Epoch 105/1000 train_loss: 0.0011715145083144307 -- val_f1_macro: 0.9695918318662182
+Epoch 106/1000 train_loss: 0.0012541065225377679 -- val_f1_macro: 0.9680121867683593
+Epoch 107/1000 train_loss: 0.0010123689426109195 -- val_f1_macro: 0.9691535890967466
+Epoch 108/1000 train_loss: 0.001441830419935286 -- val_f1_macro: 0.9699445227096506
+Epoch 109/1000 train_loss: 0.0008977878605946898 -- val_f1_macro: 0.9695232325766093
+Epoch 0/1000 train_loss: 0.6902469992637634 -- val_f1_macro: 0.40415466886055124
+Epoch 1/1000 train_loss: 0.6226586699485779 -- val_f1_macro: 0.40415466886055124
+Epoch 2/1000 train_loss: 0.616579532623291 -- val_f1_macro: 0.40415466886055124
+Epoch 3/1000 train_loss: 0.530620813369751 -- val_f1_macro: 0.40415466886055124
+Epoch 4/1000 train_loss: 0.4787014126777649 -- val_f1_macro: 0.7444236774709386
+Epoch 5/1000 train_loss: 0.4550752639770508 -- val_f1_macro: 0.7483073650218206
+Epoch 6/1000 train_loss: 0.418655127286911 -- val_f1_macro: 0.8130669258068874
+Epoch 7/1000 train_loss: 0.39269155263900757 -- val_f1_macro: 0.7943639977285633
+Epoch 8/1000 train_loss: 0.40340161323547363 -- val_f1_macro: 0.8281314260499132
+Epoch 9/1000 train_loss: 0.36005762219429016 -- val_f1_macro: 0.8330232363345498
+Epoch 10/1000 train_loss: 0.3310639560222626 -- val_f1_macro: 0.8617723187911726
+Epoch 11/1000 train_loss: 0.31827619671821594 -- val_f1_macro: 0.8692741014466119
+Epoch 12/1000 train_loss: 0.29676347970962524 -- val_f1_macro: 0.8705046353708361
+Epoch 13/1000 train_loss: 0.28768619894981384 -- val_f1_macro: 0.8796595023118439
+Epoch 14/1000 train_loss: 0.2713586986064911 -- val_f1_macro: 0.8944873286293611
+Epoch 15/1000 train_loss: 0.24908998608589172 -- val_f1_macro: 0.9026346523118158
+Epoch 16/1000 train_loss: 0.24838478863239288 -- val_f1_macro: 0.9007064851826622
+Epoch 17/1000 train_loss: 0.22960123419761658 -- val_f1_macro: 0.9121001535505726
+Epoch 18/1000 train_loss: 0.21138741075992584 -- val_f1_macro: 0.9108761303724443
+Epoch 19/1000 train_loss: 0.21215440332889557 -- val_f1_macro: 0.9239962415857609
+Epoch 20/1000 train_loss: 0.1919865608215332 -- val_f1_macro: 0.930600025309243
+Epoch 21/1000 train_loss: 0.18256375193595886 -- val_f1_macro: 0.9298411314540347
+Epoch 22/1000 train_loss: 0.17919348180294037 -- val_f1_macro: 0.9399944500143962
+Epoch 23/1000 train_loss: 0.16040311753749847 -- val_f1_macro: 0.9391122852172563
+Epoch 24/1000 train_loss: 0.15664958953857422 -- val_f1_macro: 0.9528728333537247
+Epoch 25/1000 train_loss: 0.14091037213802338 -- val_f1_macro: 0.95817753973639
+Epoch 26/1000 train_loss: 0.13584181666374207 -- val_f1_macro: 0.9509887184387309
+Epoch 27/1000 train_loss: 0.12491718679666519 -- val_f1_macro: 0.9598199571186612
+Epoch 28/1000 train_loss: 0.11352179944515228 -- val_f1_macro: 0.9589502503023453
+Epoch 29/1000 train_loss: 0.11070365458726883 -- val_f1_macro: 0.959386609583686
+Epoch 30/1000 train_loss: 0.10122299939393997 -- val_f1_macro: 0.9649700224975623
+Epoch 31/1000 train_loss: 0.09031415730714798 -- val_f1_macro: 0.9682363905487638
+Epoch 32/1000 train_loss: 0.08821755647659302 -- val_f1_macro: 0.9637111812975487
+Epoch 33/1000 train_loss: 0.08333010226488113 -- val_f1_macro: 0.9718017000934291
+Epoch 34/1000 train_loss: 0.07644705474376678 -- val_f1_macro: 0.9720547370486171
+Epoch 35/1000 train_loss: 0.06786511093378067 -- val_f1_macro: 0.9705772545623029
+Epoch 36/1000 train_loss: 0.06559399515390396 -- val_f1_macro: 0.9730009319664492
+Epoch 37/1000 train_loss: 0.06095220148563385 -- val_f1_macro: 0.9750644630172258
+Epoch 38/1000 train_loss: 0.05539672449231148 -- val_f1_macro: 0.9682578910909532
+Epoch 39/1000 train_loss: 0.05397876352071762 -- val_f1_macro: 0.9753548569101461
+Epoch 40/1000 train_loss: 0.049893103539943695 -- val_f1_macro: 0.9731984357364348
+Epoch 41/1000 train_loss: 0.04352855682373047 -- val_f1_macro: 0.9728419275542899
+Epoch 42/1000 train_loss: 0.04169940575957298 -- val_f1_macro: 0.974530412726881
+Epoch 43/1000 train_loss: 0.0415843203663826 -- val_f1_macro: 0.9680287925786595
+Epoch 44/1000 train_loss: 0.04726001247763634 -- val_f1_macro: 0.9690749462132895
+Epoch 45/1000 train_loss: 0.05764935910701752 -- val_f1_macro: 0.9706880625709864
+Epoch 46/1000 train_loss: 0.04036254063248634 -- val_f1_macro: 0.9698903090957807
+Epoch 47/1000 train_loss: 0.037413809448480606 -- val_f1_macro: 0.9785100357383059
+Epoch 48/1000 train_loss: 0.03720807284116745 -- val_f1_macro: 0.9773749183564333
+Epoch 49/1000 train_loss: 0.033733803778886795 -- val_f1_macro: 0.9740441787349112
+Epoch 50/1000 train_loss: 0.029158974066376686 -- val_f1_macro: 0.970273379274589
+Epoch 51/1000 train_loss: 0.03235124424099922 -- val_f1_macro: 0.9771398422457827
+Epoch 52/1000 train_loss: 0.023789040744304657 -- val_f1_macro: 0.9756889831887676
+Epoch 53/1000 train_loss: 0.029415633529424667 -- val_f1_macro: 0.9759104122576534
+Epoch 54/1000 train_loss: 0.020539622753858566 -- val_f1_macro: 0.9741150190886199
+Epoch 55/1000 train_loss: 0.02442030794918537 -- val_f1_macro: 0.9748720617573077
+Epoch 56/1000 train_loss: 0.020096061751246452 -- val_f1_macro: 0.9766608729515981
+Epoch 57/1000 train_loss: 0.016976958140730858 -- val_f1_macro: 0.9769713831478537
+Epoch 58/1000 train_loss: 0.018924234434962273 -- val_f1_macro: 0.9723794004454382
+Epoch 59/1000 train_loss: 0.015145043842494488 -- val_f1_macro: 0.9713929141930813
+Epoch 60/1000 train_loss: 0.015277102589607239 -- val_f1_macro: 0.9721008139834078
+Epoch 61/1000 train_loss: 0.013124375604093075 -- val_f1_macro: 0.9735557531655943
+Epoch 62/1000 train_loss: 0.012360868975520134 -- val_f1_macro: 0.9735409446108652
+Epoch 63/1000 train_loss: 0.011708015576004982 -- val_f1_macro: 0.971283386741075Splits training: 100%|██████████| 5/5 [00:56<00:00, 10.77s/it]Splits training: 100%|██████████| 5/5 [00:56<00:00, 11.29s/it]
+
+Epoch 64/1000 train_loss: 0.009788643568754196 -- val_f1_macro: 0.9694252489105091
+Epoch 65/1000 train_loss: 0.009592904709279537 -- val_f1_macro: 0.9701278938382369
+Epoch 66/1000 train_loss: 0.008090787567198277 -- val_f1_macro: 0.973123402378941
+Epoch 67/1000 train_loss: 0.00705482205376029 -- val_f1_macro: 0.974301901649725
+Epoch 68/1000 train_loss: 0.0063145095482468605 -- val_f1_macro: 0.9693080393524707
+Epoch 69/1000 train_loss: 0.00574675714597106 -- val_f1_macro: 0.9686242655619635
+Epoch 70/1000 train_loss: 0.004827085882425308 -- val_f1_macro: 0.9693417857813486
+Epoch 71/1000 train_loss: 0.003870828775689006 -- val_f1_macro: 0.9724101544345654
+Epoch 72/1000 train_loss: 0.0037323348224163055 -- val_f1_macro: 0.9739285453262225
+Epoch 73/1000 train_loss: 0.0038084390107542276 -- val_f1_macro: 0.9708335918308262
+Epoch 74/1000 train_loss: 0.0030348198488354683 -- val_f1_macro: 0.9685729039200881
+Epoch 75/1000 train_loss: 0.003466225927695632 -- val_f1_macro: 0.9693417857813486
+Epoch 76/1000 train_loss: 0.0021938271820545197 -- val_f1_macro: 0.9716060810663647
+Epoch 77/1000 train_loss: 0.0021788219455629587 -- val_f1_macro: 0.9712036969332791
+Epoch 78/1000 train_loss: 0.0021424342412501574 -- val_f1_macro: 0.9701114785432312
+Splits post-training:   0%|          | 0/5 [00:00<?, ?it/s]Splits post-training:  20%|██        | 1/5 [00:02<00:11,  2.82s/it]Splits post-training:  40%|████      | 2/5 [00:04<00:07,  2.43s/it]Splits post-training:  60%|██████    | 3/5 [00:07<00:04,  2.28s/it]Splits post-training:  80%|████████  | 4/5 [00:09<00:02,  2.46s/it]Splits post-training: 100%|██████████| 5/5 [00:12<00:00,  2.38s/it]Splits post-training: 100%|██████████| 5/5 [00:12<00:00,  2.41s/it]
+VAL set: 
+[VAL] accuracy: 0.9771+-0.0022
+[VAL] precision: 0.9635+-0.0102
+[VAL] f1_macro: 0.9738+-0.0024
+[VAL] f1_micro: 0.9771+-0.0022
+TEST set: 
+[TEST] accuracy: 0.9727+-0.002
+[TEST] precision: 0.9577+-0.01
+[TEST] f1_macro: 0.9688+-0.0022
+[TEST] f1_micro: 0.9727+-0.002
+TEST_coRT set: 
+[TEST_coRT] accuracy: 0.9724+-0.0023
+[TEST_coRT] precision: 0.9801+-0.0065
+[TEST_coRT] f1_macro: 0.972+-0.0024
+[TEST_coRT] f1_micro: 0.9724+-0.0023
+[TEST_coRT] roc_auc: 0.9937+-0.0016
+TEST_coURL set: 
+[TEST_coURL] accuracy: 0.9722+-0.0017
+[TEST_coURL] precision: 0.967+-0.0089
+[TEST_coURL] f1_macro: 0.9701+-0.0018
+[TEST_coURL] f1_micro: 0.9722+-0.0017
+[TEST_coURL] roc_auc: 0.9929+-0.0016
+TEST_hashSeq set: 
+[TEST_hashSeq] accuracy: 0.9577+-0.0049
+[TEST_hashSeq] precision: 1.0+-0.0
+[TEST_hashSeq] f1_macro: 0.4892+-0.0013
+[TEST_hashSeq] f1_micro: 0.9577+-0.0049
+[TEST_hashSeq] roc_auc: nan+-nan
+TEST_fastRT set: 
+[TEST_fastRT] accuracy: 0.9578+-0.0052
+[TEST_fastRT] precision: 0.9998+-0.0005
+[TEST_fastRT] f1_macro: 0.6074+-0.0197
+[TEST_fastRT] f1_micro: 0.9578+-0.0052
+[TEST_fastRT] roc_auc: 0.9922+-0.0056
+TEST_tweetSim set: 
+[TEST_tweetSim] accuracy: 0.9577+-0.0049
+[TEST_tweetSim] precision: 1.0+-0.0
+[TEST_tweetSim] f1_macro: 0.4892+-0.0013
+[TEST_tweetSim] f1_micro: 0.9577+-0.0049
+[TEST_tweetSim] roc_auc: nan+-nan

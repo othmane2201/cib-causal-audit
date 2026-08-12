@@ -1,0 +1,57 @@
+[ Using Seed : 12121995 ]
+/home/othman/cib-causal-audit/detectors/InfoOpsGFM/data/processed/cuba
+Get edge index from graph (20247N 4739499E)
+/home/othman/cib-causal-audit/detectors/InfoOpsGFM/data/processed/cuba/edge_index.th does not exist. Computing it now...
+Computing LLM-based features...
+Computing GNN features (positional_degree)...
+Compute gnnpositional_degree embed...
+/home/othman/cib-causal-audit/detectors/InfoOpsGFM/data/processed/cuba/nodefeatures/all/gnnpositional_degree.pth
+Splits training:   0%|          | 0/5 [00:00<?, ?it/s]Splits training:   0%|          | 0/5 [00:00<?, ?it/s]
+Traceback (most recent call last):
+  File "/home/othman/cib-causal-audit/detectors/InfoOpsGFM/src/run_MultiModalGNN_CrossAttention.py", line 292, in <module>
+    main(args.dataset, train_hyperparameters, model_hyperparameters, hyper_parameters, args.device)
+  File "/home/othman/cib-causal-audit/detectors/InfoOpsGFM/src/run_MultiModalGNN_CrossAttention.py", line 153, in main
+    pred = model(node_features, struct_node_features, edge_index).flatten()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/othman/Goodware_Collection_Pipeline/venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/othman/Goodware_Collection_Pipeline/venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/othman/cib-causal-audit/detectors/InfoOpsGFM/src/run_MultiModalGNN_CrossAttention.py", line 52, in forward
+    return self.gnn(multimodal_node_features, edge_index)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/othman/Goodware_Collection_Pipeline/venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/othman/Goodware_Collection_Pipeline/venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/othman/cib-causal-audit/detectors/InfoOpsGFM/src/models.py", line 33, in forward
+    node_features = self.conv2(node_features, edge_index)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/othman/Goodware_Collection_Pipeline/venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/othman/Goodware_Collection_Pipeline/venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/othman/Goodware_Collection_Pipeline/venv/lib/python3.12/site-packages/torch_geometric/nn/conv/sage_conv.py", line 134, in forward
+    out = self.propagate(edge_index, x=x, size=size)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/torch_geometric.nn.conv.sage_conv_SAGEConv_propagate_zojeuh8k.py", line 173, in propagate
+    kwargs = self.collect(
+             ^^^^^^^^^^^^^
+  File "/tmp/torch_geometric.nn.conv.sage_conv_SAGEConv_propagate_zojeuh8k.py", line 83, in collect
+    x_j = self._index_select(_x_0, edge_index_j)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/othman/Goodware_Collection_Pipeline/venv/lib/python3.12/site-packages/torch_geometric/nn/conv/message_passing.py", line 267, in _index_select
+    return self._index_select_safe(src, index)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/othman/Goodware_Collection_Pipeline/venv/lib/python3.12/site-packages/torch_geometric/nn/conv/message_passing.py", line 290, in _index_select_safe
+    raise e
+  File "/home/othman/Goodware_Collection_Pipeline/venv/lib/python3.12/site-packages/torch_geometric/nn/conv/message_passing.py", line 271, in _index_select_safe
+    return src.index_select(self.node_dim, index)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 9.02 GiB. GPU 0 has a total capacity of 11.89 GiB of which 2.24 GiB is free. Including non-PyTorch memory, this process has 9.57 GiB memory in use. Of the allocated memory 388.65 MiB is allocated by PyTorch, and 9.02 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)

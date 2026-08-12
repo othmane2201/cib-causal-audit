@@ -1,0 +1,8 @@
+data/
+detectors/
+*.zip
+*.pkl
+*.pt
+__pycache__/
+*.pyc
+.env

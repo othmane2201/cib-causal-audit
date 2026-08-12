@@ -1,0 +1,46 @@
+Dataset: Russia
+Model: IOHunter (MultiModalGNN_CrossAttention)
+GNN: sage | LR: 1e-2 | Early stopping: 30 | Splits: 5
+Date: 2026-08-04
+
+VAL set:
+accuracy: 0.9343+-0.0191
+precision: 0.9576+-0.0193
+f1_macro: 0.9288+-0.0216
+f1_micro: 0.9343+-0.0191
+
+TEST set (Full model):
+accuracy: 0.9208+-0.0143
+precision: 0.9468+-0.0406
+f1_macro: 0.914+-0.0162
+f1_micro: 0.9208+-0.0143
+
+TEST_coRT:
+accuracy: 0.9007+-0.0327
+precision: 0.9918+-0.01
+f1_macro: 0.8988+-0.0333
+roc_auc: 0.9698+-0.0158
+
+TEST_coURL:
+accuracy: 0.9164+-0.0169
+precision: 0.9508+-0.0426
+f1_macro: 0.9117+-0.0182
+roc_auc: 0.9619+-0.01
+
+TEST_hashSeq:
+accuracy: 0.8436+-0.0547
+precision: 1.0+-0.0
+f1_macro: 0.4571+-0.0162
+roc_auc: nan
+
+TEST_fastRT:
+accuracy: 0.8436+-0.0547
+precision: 1.0+-0.0
+f1_macro: 0.4571+-0.0162
+roc_auc: nan
+
+TEST_tweetSim:
+accuracy: 0.8436+-0.0547
+precision: 1.0+-0.0
+f1_macro: 0.4571+-0.0162
+roc_auc: nan
