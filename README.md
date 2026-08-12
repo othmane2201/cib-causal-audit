@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/1331978689.svg)](https://doi.org/10.5281/zenodo.21903492)
+
 # CIB Causal Audit
 
 Code and results for the paper:
